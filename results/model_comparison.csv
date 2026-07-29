@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc
+LogisticRegression,0.745,0.513,0.802,0.626,0.845
+RandomForest,0.782,0.618,0.468,0.533,0.821
+PyTorch MLP,0.764,0.539,0.757,0.63,0.833
